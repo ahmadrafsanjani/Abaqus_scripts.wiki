@@ -1,3 +1,3 @@
 Welcome to the **ABAQUS Scripts** wiki!
 
-Here, you can find exemplary Python scripts for solid mechanics problems.
+Here, you can find exemplary Python scripts for finite element simulation of solid mechanics problems in ABAQUS.
