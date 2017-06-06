@@ -11,4 +11,4 @@ You can run the code in windows command line (CMD) as:
 
 
 # Strain Energy in Shell Elements
-ABAQUS outputs the _total strain energy_ (ALLSE) and does not provide the contributions of _membrane strain energy_ (MSE) and _bending strain energy_ (BSE) separately. In this example, we calculate MSE and BSE from _section forces_ (SF) and _section moments_ (SM) and _section strains_ (SE) and section curvatures (SK).
+ABAQUS outputs the _total strain energy_ (ALLSE) and does not provide the contributions of _membrane strain energy_ (MSE) and _bending strain energy_ (BSE) separately. In this example, we calculate MSE and BSE from _section forces_ (SF), _section moments_ (SM), _section strains_ (SE) and section curvatures (SK).
